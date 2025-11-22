@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #e6f2ff;
+  padding: 20px;
+}
+
+nav {
+  background-color: #cce0ff;
+  padding: 10px;
+}
+
+main {
+  background-color: #f7faff;
+  font-size: 15px;
+  padding: 20px;
+}
+
+footer {
+  background-color: #e6f0ff;
+  padding: 10px;
+  text-align: center;
+}
+
+li {
+  display: inline-block;
+  width: 150px;
+}
+
+h1 {
+  text-align: center;
+  font-family: 'Trebuchet MS', sans-serif;
+  color: #003366;
+}
+
+p {
+  line-height: 1.6;
+}
